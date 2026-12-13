@@ -38,7 +38,7 @@ export default function AuthCard({ onAuth }: { onAuth: () => void }) {
           <span className="text-xs font-semibold tracking-widest uppercase text-emerald-400">
             Financial Arena
           </span>
-          <h1 className="text-3xl font-bold tracking-tight mt-1">JAPAN LEVOL</h1>
+          <h1 className="text-3xl font-bold tracking-tight mt-1">TRUST FUND BABIES</h1>
           <p className="text-zinc-400 text-sm mt-1">
             {isSignUp ? 'Create your account to join or launch a race.' : 'Sign in to track your targets.'}
           </p>
